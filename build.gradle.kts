@@ -2,7 +2,7 @@ group = "com.gradle.develocity.api"
 description = "Develocity API sample"
 
 plugins {
-    id("org.openapi.generator") version "7.27.0"
+    id("org.openapi.generator") version "7.28.0"
     kotlin("jvm") version embeddedKotlinVersion apply false
     `java-library`
     application
